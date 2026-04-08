@@ -8,5 +8,66 @@
 </head>
 <body>
 
+  <header>
+    <nav>
+      <div class="logo">WebForge</div>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h1>Creamos experiencias digitales</h1>
+      <p>Diseño web, desarrollo y estrategia digital para tu negocio.</p>
+      <a href="#contacto" class="btn">Trabajemos juntos</a>
+    </section>
+
+    <section id="servicios">
+      <h2>Nuestros servicios</h2>
+      <div class="servicios-grid">
+        <div class="card">
+          <h3>Diseño web</h3>
+          <p>Sitios modernos, rápidos y responsivos.</p>
+        </div>
+        <div class="card">
+          <h3>Desarrollo PHP</h3>
+          <p>Aplicaciones dinámicas con back-end robusto.</p>
+        </div>
+        <div class="card">
+          <h3>SEO & Marketing</h3>
+          <p>Posicionamiento y estrategia de contenidos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos recientes</h2>
+      <div class="galeria" id="galeria">
+        <!-- JS inyectará las tarjetas aquí -->
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contáctanos</h2>
+      <form action="contacto.php" method="POST" id="form-contacto">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu correo" required>
+        <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar mensaje</button>
+      </form>
+      <div id="respuesta"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 WebForge Studio. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
